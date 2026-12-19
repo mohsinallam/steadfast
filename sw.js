@@ -1,4 +1,4 @@
-﻿// Offline support: try the network first (so updates show at once), fall back to the cache when offline.
+// Offline support: try the network first (so updates show at once), fall back to the cache when offline.
 const CACHE = 'steadfast-v3';
 const FILES = ['./', 'index.html', 'app.css', 'data.js', 'prayer.js', 'app.js', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
 
